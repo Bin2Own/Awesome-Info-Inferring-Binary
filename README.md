@@ -4,6 +4,7 @@
 ## Papers
 |    Paper        |    Venue     | Year |     Slide      |       Video      |       Source Code       | Dataset                |
 | :-------------: | :----------: | :--: |  :-----------: | :--------------: | :---------------------: |:---------------------: |
+| [BinRAG: An RAG-Based Decompilation Framework Fusing Name Prediction and Calling Context](https://dl.acm.org/doi/full/10.1145/3832245) | ISSTA | 2026 | S | V | - | [Artifacts](https://sites.google.com/view/binrag) |
 | [PCodeTrans: Translate Decompiled Pseudocode to Trace-Level Equivalent Source Code](https://doi.org/10.1145/3832783.3837432) | ASE | 2026 | S | V | [PCodeTrans](https://zenodo.org/records/21759680) | D |
 | [HyBinMAS: LLM-Powered Hybrid Analysis for Function Name Recovery of Stripped Binaries](https://dl.acm.org/doi/10.1145/3832783.3837532) | ASE | 2026 | S | V | [HyBinMAS](https://github.com/Fleabane11/HyBinMAS) | [HyBinMAS](https://doi.org/10.17605/OSF.IO/QZTBE) |
 | [Hieronym: Leveraging Hierarchical Multi-Source Information for Function Renaming in Stripped Binary](https://arxiv.org/abs/2609.12457) | CCS | 2026 | S | V | [Hieronym](https://github.com/NASP-THU/Hieronym) | D |
